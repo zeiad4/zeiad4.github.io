@@ -24,10 +24,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an M.S. student in Computer Science at Iowa State University, working with [Prof. Ossama Abdelkhalik](https://www.aere.iastate.edu/ossama/) in the [Department of Aerospace Engineering](https://www.aere.iastate.edu/). My current research explores diffusion-model-based control of wave energy converters under irregular ocean wave conditions.
+I am an M.S. student in Computer Science at Iowa State University, working with [Dr. Ossama Abdelkhalik](https://www.aere.iastate.edu/ossama/) and [Dr. Ashraf Gaffar](https://engineering.iastate.edu/people/?p=5458). My current research explores diffusion-model-based control of wave energy converters under irregular ocean wave conditions.
 
 Previously, I worked on reinforcement learning for wave energy control at Iowa State and deep learning for coronary artery segmentation at Istanbul Technical University. I received my bachelor's degree in Computer Engineering from [Istanbul Bilgi University](https://www.bilgi.edu.tr/en/) in 2026.
 
 **Research interests:** generative AI, control theory, and robotics.
 
-[CV](/assets/pdf/Zeiad_Khafagy_CV.pdf) / [Google Scholar](https://scholar.google.com/citations?user=l_3HrLUAAAAJ&hl=en) / [GitHub](https://github.com/zeiad4)
+[CV](/assets/pdf/Zeiad_Khafagy_CV.pdf) / [Google Scholar](https://scholar.google.com/citations?user=l_3HrLUAAAAJ&hl=en) / [GitHub](https://github.com/zeiad4) / [LinkedIn](https://www.linkedin.com/in/zeiadkhafagy/)

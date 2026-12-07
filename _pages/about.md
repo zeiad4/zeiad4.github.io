@@ -7,7 +7,7 @@ subtitle: M.S. student in <a href="https://www.cs.iastate.edu/">Computer Science
 profile:
   align: right
   # To add a photo: upload it to assets/img/ and put its file name here, e.g. image: prof_pic.jpg
-  image:
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
 
 selected_papers: true # includes a list of papers marked as "selected={true}"

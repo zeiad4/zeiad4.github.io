@@ -219,30 +219,22 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  - AGENTS.md
   - al-folio-upgrade-report.md
-  - bin/
-  - CLAUDE.md
-  - Dockerfile
-  - docker-compose.yml
-  - docker-compose-slim.yml
-  - docs/
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
+  - purgecss.config.js
+  - README.md
+  - requirements.txt
+  - gems/
+  - migrations/
+  - node_modules/
+  - vendor
   # Hidden until you add content. To publish one: delete its line below and set nav: true in the page.
   - _pages/blog.md
   - _pages/projects.md
-  - purgecss.config.js
-  - README.md
-  - readme_preview/
-  - gems/
-  - migrations/
-  - vendor
 keep_files:
   - CNAME
   - .nojekyll
